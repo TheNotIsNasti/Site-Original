@@ -1,0 +1,88 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298, #1e3c72);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.cadastro-container-global {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.cadastro-card-global {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 40px 30px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cadastro-card-global:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.cadastro-title-global {
+    color: #1e3c72;
+    font-weight: bold;
+}
+
+.cadastro-input-global {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    transition: border-color 0.3s;
+}
+
+.cadastro-input-global:focus {
+    border-color: #1e3c72;
+    box-shadow: 0 0 5px rgba(30, 60, 114, 0.5);
+    outline: none;
+}
+
+.cadastro-btn-global {
+    width: 100%;
+    background: linear-gradient(90deg, #1e3c72, #2a5298);
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.cadastro-btn-global:hover {
+    background: linear-gradient(90deg, #2a5298, #1e3c72);
+    transform: translateY(-2px);
+}
+
+a.form-text {
+    text-decoration: none;
+}
+
+a.form-text:hover {
+    text-decoration: underline;
+}
+
+.form-check-input:checked {
+    background-color: #1e3c72;
+    border-color: #1e3c72;
+}

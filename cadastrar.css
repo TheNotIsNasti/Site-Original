@@ -1,0 +1,116 @@
+:root {
+    --cad-bg-global: #e8f0fe;    
+    --cad-card-global: #ffffff;     
+    --cad-accent-global: #3b82f6;   
+    --cad-accent2-global: #60a5fa; 
+    --cad-text-global: #1f2937;    
+    --cad-muted-global: #6b7280;    
+}
+
+body {
+    background: var(--cad-bg-global);
+    color: var(--cad-text-global);
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.cadastro-container-global {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 2rem 1rem;
+}
+
+.cadastro-card-global {
+    background: var(--cad-card-global);
+    padding: 2.5rem 2rem;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.cadastro-title-global {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--cad-accent-global);
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.cadastro-form-global .cadastro-label-global {
+    color: var(--cad-text-global);
+    font-weight: 500;
+}
+
+.cadastro-form-global .cadastro-input-global {
+    background: #f5f9ff;
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+    color: var(--cad-text-global);
+    padding: 0.65rem 1rem;
+    transition: border 0.3s ease, background 0.3s ease;
+    width: 100%;
+    margin-top: 0.3rem;
+}
+
+.cadastro-form-global .cadastro-input-global:focus {
+    border-color: var(--cad-accent-global);
+    background: #ffffff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+.cadastro-btn-global {
+    width: 100%;
+    padding: 0.7rem;
+    font-weight: 600;
+    border-radius: 50px;
+    background: var(--cad-accent-global);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+}
+
+.cadastro-btn-global:hover {
+    background: var(--cad-accent2-global);
+    transform: translateY(-1px);
+}
+
+.cadastro-link-global a {
+    color: var(--cad-accent-global);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.cadastro-link-global a:hover {
+    color: var(--cad-accent2-global);
+}
+
+.voltar {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: var(--cad-accent-global);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.voltar:hover {
+    color: var(--cad-accent2-global);
+}
+
+@media (max-width: 576px) {
+    .cadastro-card-global {
+        padding: 2rem 1.5rem;
+    }
+
+    .cadastro-title-global {
+        font-size: 1.6rem;
+    }
+}

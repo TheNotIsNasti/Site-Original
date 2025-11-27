@@ -1,0 +1,113 @@
+body {
+    background-color: #f4f7ff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+}
+
+.navbar {
+    background-color: #000 !important;
+    padding: 12px 0;
+    border-bottom: 2px solid #000;
+}
+
+.navbar-brand {
+    color: #fff !important;
+}
+
+.nav-link {
+    color: #eaeaea !important;
+    font-weight: 500;
+    margin-right: 12px;
+    transition: .2s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+.hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #e9f1ff, #f7f9ff);
+}
+
+.hero h1 {
+    color: #0d6efd;
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #3a3a3a;
+    margin: 15px 0 25px;
+}
+
+.hero-buttons a {
+    margin: 0 8px;
+}
+
+/* FEATURES */
+.features {
+    margin: 50px auto;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: .3s;
+    border: 1px solid #e2e8ff;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.feature-card i {
+    font-size: 2.8rem;
+    color: #0d6efd;
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* CTA */
+.cta {
+    background: #ffffff;
+    padding: 60px 0;
+    margin-top: 40px;
+}
+
+.cta h2 {
+    color: #0d6efd;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.cta p {
+    font-size: 1rem;
+    color: #3a3a3a;
+    margin-bottom: 20px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .feature-card {
+        padding: 22px 15px;
+    }
+}
